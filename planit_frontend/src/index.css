@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* {
+  'planit-blue': '#B1D3F1',
+  'planit-green-primary': '#B4E5A2',
+  'planit-green-secondary': '#8ED973',
+  'planit-purple-primary': '#CFD2F3',
+  'planit-purple-secondary': '#B5B9ED',
+} */
+
+@font-face {
+  font-family: 'Biome';
+  src: url('./assets/Biome.woff2') format('woff2');
+}
+
+:root {
+  font-family: 'Biome';
+  color: #404040;
+}
+
+body {
+  background-color: #B1D3F1;
+  margin: 0;
+  font-family: sans-serif;
+}
